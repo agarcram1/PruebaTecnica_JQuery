@@ -1,0 +1,18 @@
+co/sqasa/tasks/SeleccionarFecha.java
+ co.sqasa.tasks.SeleccionarFecha
+co/sqasa/questions/LaFechaSeleccionada.java
+ co.sqasa.questions.LaFechaSeleccionada
+co/sqasa/Steps/TestStepDefinition.java
+ co.sqasa.Steps.TestStepDefinition
+co/sqasa/tasks/EscribirFecha.java
+ co.sqasa.tasks.EscribirFecha
+co/sqasa/questions/LaEdicionManual.java
+ co.sqasa.questions.LaEdicionManual
+co/sqasa/userinterfaces/DatepickerPage.java
+ co.sqasa.userinterfaces.DatepickerPage
+co/sqasa/tasks/SeleccionarDiaEnCalendario.java
+ co.sqasa.tasks.SeleccionarDiaEnCalendario
+co/sqasa/runners/DatepickerRunner.java
+ co.sqasa.runners.DatepickerRunner
+co/sqasa/tasks/AbrirPagina.java
+ co.sqasa.tasks.AbrirPagina

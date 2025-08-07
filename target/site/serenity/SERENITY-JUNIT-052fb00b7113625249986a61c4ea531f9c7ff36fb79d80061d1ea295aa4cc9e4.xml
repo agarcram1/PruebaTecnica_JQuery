@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><testsuite errors="0" failures="1" name="Automatización de selección de fechas en JQueryUI Datepicker" skipped="0" tests="3" time="8.75" timestamp="2025-08-07 02:09:23"><testcase name="Reserva de una cita seleccionando una fecha en el calendario"/><testcase name="Selección de una fecha específica en un mes diferente"/><testcase name="Validación de campo bloqueado"><failure message="&#10;Expected: is &lt;true&gt;&#10;     but: was &lt;false&gt;" type="java.lang.AssertionError">
+Expected: is &lt;true&gt;
+     but: was &lt;false&gt;</failure><system-err>
+Expected: is &lt;true&gt;
+     but: was &lt;false&gt;&#13;
+co.sqasa.Steps.TestStepDefinition.noDeberíaPoderModificarElCampoManualmente(TestStepDefinition.java:62)&#13;
+✽.no debería poder modificar el campo manualmente(test/resources/features/test.feature:17)&#13;
+</system-err></testcase></testsuite>
